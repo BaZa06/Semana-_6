@@ -1,0 +1,8 @@
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\obj\Debug\Problema 1.csproj.AssemblyReference.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\obj\Debug\Problema 1.csproj.CoreCompileInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\bin\Debug\Problema 1.exe.config
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\bin\Debug\Problema 1.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\bin\Debug\Problema 1.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\obj\Debug\Problema 1.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\obj\Debug\Problema 1.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\Segundo semestre\Semana 6\Exposición de problema 1\Problema 1\obj\Debug\Problema 1.exe.config
